@@ -1,0 +1,3 @@
+const SUPPORTED_STOCKS = ["GOOG", "TSLA", "AMZN", "META", "NVDA"];
+
+export { SUPPORTED_STOCKS };
